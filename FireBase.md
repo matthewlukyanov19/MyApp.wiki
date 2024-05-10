@@ -1,0 +1,3 @@
+As stated in page 1, I used Firebase Firestore, a NoSQL cloud database provided by Google Firebase, to store my data. I used Firebase Firestore for its real-time database capabilities, its ease of integration with Angular through AngularFire, and its scalability for handling data storage and retrieval in your application. Below are some images of me using Firebase Firestore, and it storing the data for already signed up users through authentication then through messaging app stored in MyApp.
+![image](https://github.com/matthewlukyanov19/MyApp/assets/158042573/d5bd7c93-6367-424e-844e-41cfb2a798bc)
+![image](https://github.com/matthewlukyanov19/MyApp/assets/158042573/9e20840c-69ba-4169-adef-b3572b9af3c6)
